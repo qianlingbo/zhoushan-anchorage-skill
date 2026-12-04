@@ -11,14 +11,14 @@ https://raw.githubusercontent.com/qianlingbo/zhoushan-anchorage-skill/main/SKILL
 ```
 
 或者手动复制 `SKILL.md` 到 `~/.agents/skills/zhoushan-anchorage/SKILL.md`，
-并确保 `scripts/query.py` 放在同一目录下。
+并保留 `scripts/query.py` 相对于 `SKILL.md` 的路径。
 
 ## 查询示例
 
 ```bash
 python3 scripts/query.py                    # 全部锚地概览
 python3 scripts/query.py 虾峙门外锚地        # 查特定锚地
-python3 scripts/query.py 虾峙门外锚地 14时  # 锚地+时间段
+python3 scripts/query.py 虾峙门外锚地 14:00 # 当天北京时间 14:00 对应的窗口
 ```
 
 ## 数据来源
